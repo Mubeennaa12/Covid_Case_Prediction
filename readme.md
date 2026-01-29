@@ -15,6 +15,9 @@ A machine learning web application that predicts future COVID-19 cases using his
 - Pandas
 - Matplotlib
 
+ Live App: https://mubeennaa12-covid-case-prediction-app-njw6vv.streamlit.app/
+
+
 ## How to Run
 
 ```bash
